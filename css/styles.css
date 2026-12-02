@@ -13,8 +13,6 @@ whitesmoke - white
 black
 */
 
-
-
 :root {
   --celadon: #94e8b4;
   --muted-teal: #72bda3;
@@ -24,22 +22,40 @@ black
   --dark-text: black;
   --light-text: whitesmoke;
 
+  --card-hover: #3d4f40;
+  --summary-background: #506b54;
+
   --text: #565550;
   --muted: #A6A39B;
-  --link: #8C887D;
-  --hover: rgb(31, 152, 168); /* temporary color */
-  --selected: rgb(158, 235, 224); /* temporary color */
-  --hover: red; /* temporary color */
-  --selected: rgb(208, 208, 208); /* temporary color */
-}
+  /* --link: #8C887D; */
+  /* --link: #d5f7cd; */
+  --selected: rgb(208, 208, 208);
 
-html {
-  background-color: var(--deep-mocha);
+  /* --link: #74a6f7; */
+  /* --link-hover: #2e6cd1; */
+
+  /* blue links */
+  /* --link: #2e6cd1; */
+  /* --link-hover: #0b52c4; */
+
+  --link: #c2d3c4;
+  --link-hover: #9db2a0;
+
+  --background-2: #5f7262;
 }
 
 body {
-  background-color: var(--background);
+  background-color: var(--deep-mocha);
+  padding-top: 60px;
 }
+/**/
+/* body { */
+/*   background-color: var(--background); */
+/* } */
+
+/* body { */
+/*   background-color: var(--background-2) */
+/* } */
 
 h1, h2 {
   color: var(--headers);
@@ -47,10 +63,6 @@ h1, h2 {
 
 p {
   color: var(--text);
-}
-
-.container p {
-  color: var(--light-text);
 }
 
 .reference{
@@ -66,12 +78,16 @@ p {
 }
 
 .container {
-  max-width: 600px;
+  max-width: 850px;
   margin: 10px auto;
   padding: 15px;
   color: var(--light-text);
   border: 1px solid var(--muted);
   background-color: var(--granite);
+}
+
+.container p {
+  color: var(--light-text);
 }
 
 .copyright {
@@ -83,7 +99,7 @@ p {
 }
 
 summary {
-  color: var(--text);
+  color: var(--light-text);
   border: 1px solid var(--muted);
   padding: 20px;
   background: var(--background);
@@ -98,13 +114,23 @@ summary + div {
   color: var(--text);
   border: 1px solid var(--muted);
   padding: 10px;
-  background: var(--selected);
+  /* background: var(--selected); */
+  background: var(--summary-background);
   margin: 5px;
   word-wrap: break-word;
 }
 
 details[open] summary {
-  background: var(--selected);
+  /* background: var(--selected); */
+  background: var(--summary-background);
+  /* color: var(--dark-text); */
+  color: var(--light-text);
+}
+
+details[open] p {
+  /* color: var(--dark-text); */
+  color: var(--light-text);
+  background: var(--summary-background);
 }
 
 .card img {
@@ -112,21 +138,32 @@ details[open] summary {
   height: 100%;
   object-fit: contain;
 }
-  
+
 .site-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 1rem;
-  padding: 0.75rem 1.5rem;
+  gap: 16px;
+  padding: 8px 24px;
   background-color: var(--granite);
-  position: sticky;
+  /* position: sticky; */
+  position: fixed; /* new */
   top: 0;
+  left: 0; /* new */
+  width: 100%; /* new */
   z-index: 100;
-  border-top: 10px solid var(--deep-mocha);
+  border-bottom: 1px solid var(--muted);
+  box-sizing: border-box; /* new */
 }
 
-.page-link {
+.site-header nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  width: 100%;
+}
+
 .card {
   border: 1px solid var(--muted);
   margin: 10px;
@@ -137,17 +174,22 @@ details[open] summary {
 .card:hover {
   margin: 10px;
   padding: 10px;
-  background-color: var(--selected);
-  border: 1px solid var(--hover);
+  /* background-color: var(--sea-green); */
+  background-color: var(--card-hover);
 }
 
-.page-link {
+.card:hover p {
+  background-color: var(--card-hover);
+}
+
+.link {
   color: var(--link);
 }
 
-.page-link:hover {
-  color: var(--hover);
+.link:hover {
+  color: var(--link-hover);
 }
+
 .bird-facts{
   width: 100%;
   border-collapse: collapse;
@@ -159,20 +201,7 @@ details[open] summary {
   margin-bottom : 12px;
 }
 
-.bird-facts th,
-.bird-facts td {
-  padding: 10px;
-  text-align: left;
-  vertical-align: top;
-  border-bottom: 1px solid var(--muted);
-}
-
-.bird-facts th {
-  color: var(--headers);
-}
-
 table {
-  font-family: arial, sans-serif;
   border-collapse: collapse;
   width: 100%;
 }
@@ -183,6 +212,17 @@ td, th {
   padding: 8px;
 }
 
-tr:nth-child(even) {
-  background-color: #dddddd;
+th {
+  background-color: var(--card-hover);
+  font-weight: bold;
+}
+
+td {
+  /* background-color: #ffffff; */
+  background-color: var(--granite);
+}
+
+
+ul li::marker {
+  color: var(--light-text);
 }
