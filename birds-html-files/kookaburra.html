@@ -17,6 +17,7 @@
 
     <title>Laughing Kookaburra | Best Birds</title>
     <link href="../css/styles.css" rel="stylesheet">
+    <link href="../css/kookaburra.css" rel="stylesheet">
   </head>
   <body>
 
@@ -38,15 +39,18 @@
       <p><i>Dacelo novaeguineae</i></p>
     </div>
 
-    <div class="container">
+    <!-- Source - https://www.w3schools.com/html/html5_audio.asp -->
+    <div class="container birdcall">
       <p>The <i>Laughing Kookaburra</i> is native to the east coast of Australia. A carnivorous bird known for its distinct call, which sounds like a person laughing.</p>
-      <audio controls aria-label="Call of the Laughing Kookaburra">
-        <source src="../assets/kookaburra/LaughingKookaburra.ogg" type="audio/ogg">
-        Your browser does not support the audio element.
-      </audio>
-      <figcaption> 
-        <a href="https://commons.wikimedia.org/wiki/File:LaughingKookaburra.ogg" class="link">Kuco</a>, Public domain, via Wikimedia Commons
-      </figcaption>
+      <figure>
+        <audio controls aria-label="Call of the Laughing Kookaburra">
+          <source src="../assets/kookaburra/LaughingKookaburra.ogg" type="audio/ogg">
+          Your browser does not support the audio element.
+        </audio>
+        <figcaption>
+          <a href="https://commons.wikimedia.org/wiki/File:LaughingKookaburra.ogg" class="link">Kuco</a>, Public domain, via Wikimedia Commons
+        </figcaption>
+      </figure>
     </div>
 
     <div class="container bird-image-container">
@@ -57,7 +61,40 @@
 
     <div class="container"> <!-- Facts Table -->
       <table>
-        <tbody></tbody>
+        <tbody>
+          <tr>
+            <td>Scientific name</td>
+            <td><i>Dacelo novaeguineae</i></td>
+          </tr>
+          <tr>
+            <td>Length</td>
+            <td>40-45 cm (16-18 in)</td>
+          </tr>
+          <tr>
+            <td>Weight</td>
+            <td>190-465 g (6.7-16.4 oz); females are usually heavier</td>
+          </tr>
+          <tr>
+            <td>Wingspan</td>
+            <td>About 56-66 cm (22-26 in)</td>
+          </tr>
+          <tr>
+            <td>Lifespan</td>
+            <td>About 12 years in the wild; up to 20 years in captivity</td>
+          </tr>
+          <tr>
+            <td>Habitat</td>
+            <td>Eucalypt forest and woodland, farmland, parks and gardens</td>
+          </tr>
+          <tr>
+            <td>Diet</td>
+            <td>Carnivore: mostly insects, worms and crustaceans, plus snakes, lizards, frogs, small mammals and birds</td>
+          </tr>
+          <tr>
+            <td>Conservation status</td>
+            <td>Least Concern (IUCN)</td>
+          </tr>
+        </tbody>
       </table>
     </div>
 
@@ -86,23 +123,35 @@
           <p>By <a href="//commons.wikimedia.org/w/index.php?title=User:Aa77zz&amp;action=edit&amp;redlink=1" class="new link" title="User:Aa77zz (page does not exist)">Aa77zz</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" title="Creative Commons Zero, Public Domain Dedication" class="link">CC0</a>, <a href="https://commons.wikimedia.org/wiki/Special:Redirect/page/52071458" class="link">Link</a></p>
         </figcaption>
       </div>
-      <p></p>
+      <p>The Laughing kookaburra is native to Eastern Australia. They have been introduced to other areas by humans, probably as a form of pest control due to their reputation of killing snakes. </p>
     </div>
 
     <div class="container">
       <h2>Diet and Behaviour</h2>
+      <p>The Laughing Kookaburra is a carnivorous bird, and will eat a variety of prey. They are known to eat insects, worms, small reptiles, and even small mammals. They are known to kill snakes, and have been introduced to areas outside of their native range to help control snake populations.</p>
+      <p>Despite being part of the kingfisher family, they are not typically found near water bodies and their diet does not include fish.</p>
+      <p>They are known to hunt by perching on a branch, and waiting for prey to come into view. They will then swoop down and grab their prey with their strong beaks. They are known to kill their prey by bashing it against a branch, or by smashing it against a rock.</p>
     </div>
 
     <div class="container">
       <h2>Nesting and Life Cycle</h2>
+      <p>The Laughing Kookaburra is a monogamous bird, and will mate for life. They will build their nests in tree hollows, and will lay 2-4 eggs. Both parents will take turns incubating the eggs, and will feed the chicks once they hatch. The chicks will fledge at around 6 weeks of age, and will stay with their parents for several months before becoming independent.</p>
     </div>
 
     <div class="container">
       <h2>Threat and Conservation</h2>
+      <p>The Laughing Kookaburra is currently listed as a species of least concern by the IUCN. However, they face threats from habitat loss and fragmentation, as well as from being hunted in some areas.</p>
     </div>
 
     <div class="container">
       <h2>Fun Facts</h2>
+      <ul>
+        <li>In the 19th century, this species was commonly called the "laughing jackass"</li>
+        <li>They are the largest kingfisher in the world</li>
+        <li>They are very territorial, and will defend their territory from other kookaburras</li>
+        <li>They are very social, and will often be seen in family groups</li>
+        <li>They are known to be very intelligent, and have been observed using tools to catch prey</li>
+      </ul>
     </div>
 
     <div class="container">
@@ -114,6 +163,20 @@
         <li><a href="https://www.britannica.com/animal/kookaburra" target="_blank" rel="_blank" class="link">Encyclopedia Britannica</a></li>
         <li><a href="https://animaldiversity.org/accounts/Dacelo_novaeguineae/" target="_blank" rel="_blank" class="link">Animal Diversity Web</a></li>
       </ul>
+
+      <div class="container git contact-form">
+        <h2>Contact Us</h2>
+        <p>For any questions or concerns, please fill out this form</p>
+        <form>
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" required>
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required>
+          <label for="message">Message:</label>
+          <textarea id="message" name="message" required></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
     </div>
 
     </main>
