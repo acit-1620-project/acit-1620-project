@@ -11,6 +11,8 @@
 /*   --link-hover: #9db2a0; */
 /* } */
 
+@import url('https://fonts.googleapis.com/css2?family=Chewy&family=Poppins:wght@400;700&display=swap');
+
 :root {
   /* Main backgrounds */
   --page-background: #3b322c;
@@ -43,11 +45,13 @@
 }
 
 body {
+  font-family: 'Poppins', sans-serif;
   background-color: var(--page-background);
   padding-top: 60px;
 }
 
 h1, h2, h3 {
+  font-family: 'Chewy', cursive;
   color: var(--light-text);
 }
 
@@ -219,35 +223,6 @@ td {
 
 ul li::marker {
   color: var(--light-text);
-}
-
-.blue-macaw-references a {
-  text-decoration: none;
-} 
-
-.blue-macaw-references a:hover {
-  text-decoration: underline;
-}
-
-.magpie-range-img {
-  float: left;
-  width: 300px; /* adjust as needed */
-  height: auto;
-  margin-right: 24px;
-  margin-bottom: 12px;
-}
-
-.magpie-range-img + ul {
-  overflow: hidden;
-  margin-top: 0;
-}
-
-.magpie-card{
-  display: flow-root;
-  border: 1px solid var(--border-color);
-  margin: 10px;
-  padding: 10px;
-  background-color: var(--background);
 }
 
 /* Form formatting */
