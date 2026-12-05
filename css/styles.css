@@ -13,6 +13,8 @@ whitesmoke - white
 black
 */
 
+@import url('https://fonts.googleapis.com/css2?family=Chewy&family=Poppins:wght@400;700&display=swap');
+
 :root {
   --celadon: #94e8b4;
   --muted-teal: #72bda3;
@@ -45,6 +47,7 @@ black
 }
 
 body {
+  font-family: 'Poppins', sans-serif;
   background-color: var(--deep-mocha);
   padding-top: 60px;
 }
@@ -58,6 +61,7 @@ body {
 /* } */
 
 h1, h2 {
+  font-family: 'Chewy', cursive;
   color: var(--headers);
 }
 
