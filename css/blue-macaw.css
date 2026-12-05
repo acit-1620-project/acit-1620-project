@@ -1,0 +1,8 @@
+
+.blue-macaw-references a {
+  text-decoration: none;
+} 
+
+.blue-macaw-references a:hover {
+  text-decoration: underline;
+}

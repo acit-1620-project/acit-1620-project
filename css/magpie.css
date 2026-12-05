@@ -1,0 +1,20 @@
+.magpie-range-img {
+  float: left;
+  width: 300px; /* adjust as needed */
+  height: auto;
+  margin-right: 24px;
+  margin-bottom: 12px;
+}
+
+.magpie-range-img + ul {
+  overflow: hidden;
+  margin-top: 0;
+}
+
+.magpie-card{
+  display: flow-root;
+  border: 1px solid var(--muted);
+  margin: 10px;
+  padding: 10px;
+  background-color: var(--background);
+}
