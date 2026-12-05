@@ -1,0 +1,17 @@
+/* Intro: text on the left, audio + attribution on the right */
+.birdcall {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+}
+
+.birdcall > p,
+.birdcall > figure {
+  flex: 1 1 250px;
+  margin: 0;
+}
+
+.birdcall audio {
+  width: 100%;
+}
